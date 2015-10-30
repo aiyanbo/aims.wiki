@@ -39,4 +39,4 @@ Restlet 被分为 2 大类： 读取和写入。读取的 http methods 有: GET�
 
 ### 谁在使用 Aims?
 
-[Shuyun](http://www.shuyun.com)
+[![Shuyun](http://shuyun.com/Public/front/images/index/logo.png)](http://www.shuyun.com)
